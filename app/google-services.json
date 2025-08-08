@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "652500853900",
+    "firebase_url": "https://saveme-3a2cf-default-rtdb.firebaseio.com",
+    "project_id": "saveme-3a2cf",
+    "storage_bucket": "saveme-3a2cf.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652500853900:android:eeb8a72dace526783ec7a9",
+        "android_client_info": {
+          "package_name": "com.example.saveme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAFq2IOJEAmrGws6VRDOM-sA28RYl5TVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
